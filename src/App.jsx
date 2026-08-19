@@ -226,7 +226,7 @@ function App() {
       <footer>
         <div className="container">
           <p>&copy; {new Date().getFullYear()} Aether Inc. All rights reserved.</p>
-          <p style={{ marginTop: '0.5rem', opacity: 0.5 }}>Currently in beta. Shipping late 2026.</p>
+          <p style={{ marginTop: '0.5rem', opacity: 0.5 }}>Developed by Anurag</p>
         </div>
       </footer>
     </>
